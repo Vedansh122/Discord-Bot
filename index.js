@@ -28,7 +28,26 @@ if (!DISCORD_TOKEN || !CLIENT_ID) {
 
 const DATA_FILE = './data.json';
 let db = {};
+const express = require("express");
 
+const app = express();
+const PORT = process.env.PORT || 3000;
+
+app.get("/", (req, res) => {
+    res.status(200).send("Cricket Auction Bot is running!");
+});
+
+app.get("/health", (req, res) => {
+    res.status(200).json({
+        status: "online",
+        bot: client.isReady(),
+        username: client.user?.tag || null
+    });
+});
+
+app.listen(PORT, "0.0.0.0", () => {
+    console.log(`HTTP server listening on port ${PORT}`);
+});
 if (fs.existsSync(DATA_FILE)) {
   try {
     db = JSON.parse(fs.readFileSync(DATA_FILE, 'utf8'));
