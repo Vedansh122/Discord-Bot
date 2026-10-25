@@ -1,5 +1,6 @@
 import 'dotenv/config';
 import fs from 'node:fs';
+import express from 'express';
 import {
   Client,
   GatewayIntentBits,
@@ -28,7 +29,6 @@ if (!DISCORD_TOKEN || !CLIENT_ID) {
 
 const DATA_FILE = './data.json';
 let db = {};
-const express = require("express");
 
 const app = express();
 const PORT = process.env.PORT || 3000;
@@ -362,22 +362,7 @@ client.once('ready', () => {
   console.log(`Logged in successfully as ${client.user.tag}.`);
 });
 
-// Register once at startup; global commands may take time to appear in servers.
 const rest = new REST({ version: '10' }).setToken(DISCORD_TOKEN);
-
-try {
-  await rest.put(
-    Routes.applicationCommands(CLIENT_ID),
-    { body: commands }
-  );
-  console.log('Global slash commands registered successfully.');
-} catch (error) {
-  console.error(
-    'Global slash command registration failed:',
-    error?.name ?? 'Unknown error',
-    error?.code ?? ''
-  );
-}
 
 // Tracks which administrator is entering team names.
 const pendingTeamSetup = new Map();
@@ -1435,11 +1420,31 @@ client.on('interactionCreate', async interaction => {
 // ==========================================
 // START BOT
 // ==========================================
-client.login(DISCORD_TOKEN).catch(error => {
-  console.error(
-    'Bot login failed. Check DISCORD_TOKEN and the application bot configuration.',
-    error?.name ?? 'Unknown error',
-    error?.code ?? ''
-  );
-  process.exitCode = 1;
-});
+async function startBot() {
+  try {
+    await rest.put(
+      Routes.applicationCommands(CLIENT_ID),
+      { body: commands }
+    );
+    console.log('Global slash commands registered successfully.');
+  } catch (error) {
+    console.error(
+      'Global slash command registration failed:',
+      error?.name ?? 'Unknown error',
+      error?.code ?? ''
+    );
+  }
+
+  try {
+    await client.login(DISCORD_TOKEN);
+  } catch (error) {
+    console.error(
+      'Bot login failed. Check DISCORD_TOKEN and the application bot configuration.',
+      error?.name ?? 'Unknown error',
+      error?.code ?? ''
+    );
+    process.exitCode = 1;
+  }
+}
+
+startBot();
