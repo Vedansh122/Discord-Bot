@@ -1,0 +1,2342 @@
+{
+  "1564020504711528491": {
+    "auctionName": "New",
+    "initialPurse": 90,
+    "expectedTeams": 4,
+    "started": true,
+    "ended": false,
+    "teams": [
+      {
+        "name": "CSK",
+        "initialPurse": 90,
+        "spent": 10,
+        "squad": [
+          {
+            "playerId": "1792965784665-j5bh3j-1",
+            "name": "Vaibhav Sooryavanshi",
+            "role": "MQ1",
+            "price": 10
+          }
+        ]
+      },
+      {
+        "name": "MI",
+        "initialPurse": 90,
+        "spent": 10.2,
+        "squad": [
+          {
+            "playerId": "1792965784665-eitwmk-3",
+            "name": "Ishan Kishan",
+            "role": "MQ1",
+            "price": 10.2
+          }
+        ]
+      },
+      {
+        "name": "KKR",
+        "initialPurse": 90,
+        "spent": 0,
+        "squad": []
+      },
+      {
+        "name": "RCB",
+        "initialPurse": 90,
+        "spent": 52,
+        "squad": [
+          {
+            "playerId": "1792965784665-n1hqnp-0",
+            "name": "Jasprit Bumrah",
+            "role": "MQ1",
+            "price": 40
+          },
+          {
+            "playerId": "1792965784665-42rpdo-2",
+            "name": "Axar Patel",
+            "role": "MQ1",
+            "price": 12
+          }
+        ]
+      }
+    ],
+    "players": [
+      {
+        "id": "1792965784665-n1hqnp-0",
+        "name": "Jasprit Bumrah",
+        "role": "MQ1",
+        "basePrice": 2,
+        "status": "sold",
+        "soldTo": "RCB",
+        "soldPrice": 40
+      },
+      {
+        "id": "1792965784665-j5bh3j-1",
+        "name": "Vaibhav Sooryavanshi",
+        "role": "MQ1",
+        "basePrice": 2,
+        "status": "sold",
+        "soldTo": "CSK",
+        "soldPrice": 10
+      },
+      {
+        "id": "1792965784665-42rpdo-2",
+        "name": "Axar Patel",
+        "role": "MQ1",
+        "basePrice": 2,
+        "status": "sold",
+        "soldTo": "RCB",
+        "soldPrice": 12
+      },
+      {
+        "id": "1792965784665-eitwmk-3",
+        "name": "Ishan Kishan",
+        "role": "MQ1",
+        "basePrice": 2,
+        "status": "sold",
+        "soldTo": "MI",
+        "soldPrice": 10.2
+      },
+      {
+        "id": "1792965784665-8iog4x-4",
+        "name": "Shivam Dube",
+        "role": "MQ1",
+        "basePrice": 2,
+        "status": "unsold",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-1iac0l-5",
+        "name": "Rajat Patidar",
+        "role": "MQ1",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-4pcld0-6",
+        "name": "Hardik Pandya",
+        "role": "MQ1",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-jnfj74-7",
+        "name": "Shreyas Iyer",
+        "role": "MQ1",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-feedjb-8",
+        "name": "Arshdeep Singh",
+        "role": "MQ1",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-ebj62k-9",
+        "name": "Ravindra Jadeja",
+        "role": "MQ1",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-soueah-10",
+        "name": "Heinrich Klaasen ✈️",
+        "role": "MQ1",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-phh54g-11",
+        "name": "Abhishek Sharma",
+        "role": "MQ2",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-p0o4ai-12",
+        "name": "Varun C",
+        "role": "MQ2",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-yq08cx-13",
+        "name": "Virat Kohli",
+        "role": "MQ2",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-y16btd-14",
+        "name": "Shubhman Gill",
+        "role": "MQ2",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-xrpkmn-15",
+        "name": "KL Rahul",
+        "role": "MQ2",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-ab6p8d-16",
+        "name": "Sunil Narine ✈️",
+        "role": "MQ2",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-b87u8z-17",
+        "name": "Rashid Khan ✈️",
+        "role": "MQ2",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-4lnkkl-18",
+        "name": "Sanju Samson",
+        "role": "MQ2",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-dqeiht-19",
+        "name": "Bhuvneshwar Kumar",
+        "role": "MQ2",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-r4ss47-20",
+        "name": "Nitish Kumar Reddy",
+        "role": "MQ2",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-v9tec5-21",
+        "name": "Krunal Pandya",
+        "role": "MQ2",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-mzlrhb-22",
+        "name": "Yashasvi Jaiswal",
+        "role": "BA1",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-31k4ts-23",
+        "name": "Tilak Verma",
+        "role": "BA1",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-4y3dn4-24",
+        "name": "Mitchell Marsh ✈️",
+        "role": "BA1",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-wekgkh-25",
+        "name": "Suryakumar Yadav",
+        "role": "BA1",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-f5w3hc-26",
+        "name": "Sai Sudharshan",
+        "role": "BA1",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-nqrinu-27",
+        "name": "Rinku Singh",
+        "role": "BA1",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-sob25r-28",
+        "name": "Tim David ✈️",
+        "role": "BA1",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-wtont6-29",
+        "name": "Devdutt Padikkal",
+        "role": "BA1",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-msw9fe-30",
+        "name": "Riyan Parag",
+        "role": "BA1",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-sxc6nq-31",
+        "name": "Priyansh Arya",
+        "role": "UBA1",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-0anf95-32",
+        "name": "Shashank Singh",
+        "role": "UBA1",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-3eftca-33",
+        "name": "Naman Dhir",
+        "role": "UBA1",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-j4j95y-34",
+        "name": "Ashutosh Sharma",
+        "role": "UBA1",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-ayw8ei-35",
+        "name": "Ayush Mhatre",
+        "role": "UBA1",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-51cxh6-36",
+        "name": "Ayush Badoni",
+        "role": "UBA1",
+        "basePrice": 1,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-egcblv-37",
+        "name": "Shubham Dubey",
+        "role": "UBA1",
+        "basePrice": 1,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-91cylb-38",
+        "name": "Mohammad Siraj",
+        "role": "PA1",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-bz8eu4-39",
+        "name": "Josh Hazlewood ✈️",
+        "role": "PA1",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-q0ypis-40",
+        "name": "Prince Yadav",
+        "role": "PA1",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-37vuzk-41",
+        "name": "Jofra Archer ✈️",
+        "role": "PA1",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-bbuo62-42",
+        "name": "Pat Cummins ✈️",
+        "role": "PA1",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-exn1pv-43",
+        "name": "Harshit Rana",
+        "role": "PA1",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-fqnd5j-44",
+        "name": "Kagiso Rabada ✈️",
+        "role": "PA1",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-hn5dpk-45",
+        "name": "Prasidh Krishna",
+        "role": "PA1",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-301448-46",
+        "name": "Mitchell Starc ✈️",
+        "role": "PA1",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-z3kk40-47",
+        "name": "Lungi Ngidi ✈️",
+        "role": "PA1",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-q3v3w5-48",
+        "name": "Mohsin Khan",
+        "role": "UPA1",
+        "basePrice": 1,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-slrky3-49",
+        "name": "Rasikh Dar Salam",
+        "role": "UPA1",
+        "basePrice": 1,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-9v13ed-50",
+        "name": "Kartik Tyagi",
+        "role": "UPA1",
+        "basePrice": 1,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-doea4u-51",
+        "name": "Sakib Hussain",
+        "role": "UPA1",
+        "basePrice": 1,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-19g19k-52",
+        "name": "Mukesh Chaudhary",
+        "role": "UPA1",
+        "basePrice": 1,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-lza9fp-53",
+        "name": "Vijaykumar Vyashak",
+        "role": "UPA1",
+        "basePrice": 1,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-xzaq7i-54",
+        "name": "Vaibhav Arora",
+        "role": "UPA1",
+        "basePrice": 1,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-uphj9j-55",
+        "name": "Noor Ahmad ✈️",
+        "role": "SP1",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-wu5v5i-56",
+        "name": "Ravi Bishnoi",
+        "role": "SP1",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-1bxmig-57",
+        "name": "Yuzi Chahal",
+        "role": "SP1",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-ia8f1b-58",
+        "name": "Sai Kishore",
+        "role": "SP1",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-7f6wie-59",
+        "name": "Kuldeep Yadav",
+        "role": "SP1",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-q061u1-60",
+        "name": "Suyash Sharma",
+        "role": "USP1",
+        "basePrice": 1,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-mhp3km-61",
+        "name": "Shivang Kumar",
+        "role": "USP1",
+        "basePrice": 1,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-hsxzk0-62",
+        "name": "Yash Raj Punja",
+        "role": "USP1",
+        "basePrice": 1,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-up5vsm-63",
+        "name": "Digvesh Rathi",
+        "role": "USP1",
+        "basePrice": 1,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-t89sak-64",
+        "name": "Harsh Dubey",
+        "role": "USP1",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-oijis7-65",
+        "name": "Harpreet Brar",
+        "role": "USP1",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-2ky3yd-66",
+        "name": "M Siddharth",
+        "role": "USP1",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-6ehd0k-67",
+        "name": "Nicolas Pooran ✈️",
+        "role": "WK1",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-cjm8mf-68",
+        "name": "Dhruv Jurel",
+        "role": "WK1",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-fwq8z8-69",
+        "name": "Jos Butler ✈️",
+        "role": "WK1",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-lwq6g1-70",
+        "name": "Jitesh Sharma",
+        "role": "WK1",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-3hkljh-71",
+        "name": "Josh Inglis ✈️",
+        "role": "WK1",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-6jvwqj-72",
+        "name": "Ryan Rickelton ✈️",
+        "role": "WK1",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-k0od6e-73",
+        "name": "Tristan Stubbs ✈️",
+        "role": "WK1",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-8kchfv-74",
+        "name": "Phil Salt ✈️",
+        "role": "WK1",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-1sfd4f-75",
+        "name": "Finn Allen ✈️",
+        "role": "WK2",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-qh9nbt-76",
+        "name": "Angkrish Raghuvanshi",
+        "role": "UWK1",
+        "basePrice": 1,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-51nt96-77",
+        "name": "MS Dhoni",
+        "role": "UWK1",
+        "basePrice": 1,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-qdb2uw-78",
+        "name": "Urvil Patel",
+        "role": "UWK1",
+        "basePrice": 1,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-0w6hd1-79",
+        "name": "Prabhsimran Singh",
+        "role": "UWK1",
+        "basePrice": 1,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-qtlx26-80",
+        "name": "Kartik Sharma",
+        "role": "UWK1",
+        "basePrice": 1,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-8ihxiq-81",
+        "name": "Mukul Chaudhary",
+        "role": "UWK1",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-a17bj9-82",
+        "name": "Salil Arora",
+        "role": "UWK1",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-rgsvpc-83",
+        "name": "Marco Jansen ✈️",
+        "role": "AR1",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-p3g8uc-84",
+        "name": "Mitchell Santner ✈️",
+        "role": "AR1",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-qoc03t-85",
+        "name": "Corbin Bosch ✈️",
+        "role": "AR1",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-sn02lj-86",
+        "name": "Azmatuallah Omarzai ✈️",
+        "role": "AR1",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-n9v4w9-87",
+        "name": "Will Jacks ✈️",
+        "role": "AR1",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-uxfb9m-88",
+        "name": "Jason Holder ✈️",
+        "role": "AR1",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-31jrex-89",
+        "name": "Jamie Overton ✈️",
+        "role": "AR1",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-c9v5em-90",
+        "name": "Marcus Stoinis ✈️",
+        "role": "AR1",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-uucaxr-91",
+        "name": "Vipraj Nigam",
+        "role": "UAR1",
+        "basePrice": 1,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-njubqy-92",
+        "name": "Anukul Roy",
+        "role": "UAR1",
+        "basePrice": 1,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-u2b0rq-93",
+        "name": "Nishant Sindhu",
+        "role": "UAR1",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-aogcm1-94",
+        "name": "Prashant Veer",
+        "role": "UAR1",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-uqoab7-95",
+        "name": "Arshad Khan",
+        "role": "UAR1",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-i41jiu-96",
+        "name": "Madhav Tiwari",
+        "role": "UAR1",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-ucck10-97",
+        "name": "Shahbaz Ahmad",
+        "role": "UAR1",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-ui09p8-98",
+        "name": "Jacob Bethell ✈️",
+        "role": "BA2",
+        "basePrice": 1,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-ifkr2t-99",
+        "name": "David Miller ✈️",
+        "role": "BA2",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-heaxie-100",
+        "name": "Nitish Rana",
+        "role": "BA2",
+        "basePrice": 1,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-pbsp25-101",
+        "name": "Sarfaraz Khan",
+        "role": "BA2",
+        "basePrice": 1,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-p0bnbs-102",
+        "name": "Rohit Sharma",
+        "role": "BA2",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-0z8vx9-103",
+        "name": "Dewald Brevis ✈️",
+        "role": "BA2",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-1b4iu0-104",
+        "name": "Travis Head ✈️",
+        "role": "BA2",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-8whq3z-105",
+        "name": "Venkatesh Iyer",
+        "role": "BA2",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-3ahctb-106",
+        "name": "Ruturaj Gaikwad",
+        "role": "BA2",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-hp45cu-107",
+        "name": "Aniket Verma",
+        "role": "UBA2",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-prbtob-108",
+        "name": "Nehal Wadhera",
+        "role": "UBA2",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-ljy337-109",
+        "name": "Sameer Rizvi",
+        "role": "UBA2",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-nrs7ff-110",
+        "name": "Abdul Samad",
+        "role": "UBA2",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-fc0v6k-111",
+        "name": "Himmat Singh",
+        "role": "UBA2",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-sbktk2-112",
+        "name": "Manish Pandey",
+        "role": "UBA2",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-2cdrvv-113",
+        "name": "Abhinav Manohar",
+        "role": "UBA2",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-zxst7q-114",
+        "name": "Khaleel Ahmad",
+        "role": "PA2",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-09362j-115",
+        "name": "Anshul Kamboj",
+        "role": "PA2",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-j6ksj1-116",
+        "name": "Eshan Malinga ✈️",
+        "role": "PA2",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-d0o3fm-117",
+        "name": "Mohammad Shami",
+        "role": "PA2",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-6p56he-118",
+        "name": "Nathan Ellis ✈️",
+        "role": "PA2",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-1xczvw-119",
+        "name": "Trent Boult ✈️",
+        "role": "PA2",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-u797v4-120",
+        "name": "T Natarajan",
+        "role": "PA2",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-p77s6n-121",
+        "name": "Harshal Patel",
+        "role": "PA2",
+        "basePrice": 1,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-peq6n9-122",
+        "name": "Mukesh Kumar",
+        "role": "PA2",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-esgfsk-123",
+        "name": "Avesh Khan",
+        "role": "PA2",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-z33kja-124",
+        "name": "Shardul Thakur",
+        "role": "PA2",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-wvi6uw-125",
+        "name": "Brijesh Sharma",
+        "role": "UPA2",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-umjos4-126",
+        "name": "Ashwani Kumar",
+        "role": "UPA2",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-vgfict-127",
+        "name": "Gurjapneet Singh",
+        "role": "UPA2",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-fma2cb-128",
+        "name": "Sandeep Sharma",
+        "role": "UPA2",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-blfkcl-129",
+        "name": "Prafull Hinge",
+        "role": "UPA2",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-xknxpe-130",
+        "name": "Akash Singh",
+        "role": "UPA2",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-vov5b3-131",
+        "name": "Rahul Chahar",
+        "role": "SP2",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-5nqb8a-132",
+        "name": "Maheesh Theekshana ✈️",
+        "role": "SP2",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-i4o4vu-133",
+        "name": "Manav Suthar",
+        "role": "SP2",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-qz1i7t-134",
+        "name": "Adam Zampa ✈️",
+        "role": "SP2",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-6kdkxl-135",
+        "name": "Adil Rashid ✈️",
+        "role": "SP2",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-lmjc0l-136",
+        "name": "Keshav Maharaj ✈️",
+        "role": "SP2",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-ha8ybh-137",
+        "name": "Mujeeb ur Rahman ✈️",
+        "role": "SP2",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-vhuyfx-138",
+        "name": "Allah Ghazanfar ✈️",
+        "role": "SP2",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-6znkke-139",
+        "name": "Akeal Hosein ✈️",
+        "role": "SP2",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-w3bdke-140",
+        "name": "Wanindu Hasaranga ✈️",
+        "role": "SP2",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-6ns2w0-141",
+        "name": "Shreyas Gopal",
+        "role": "USP2",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-odmrqn-142",
+        "name": "Mayank Markande",
+        "role": "USP2",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-2ccotc-143",
+        "name": "Karn Sharma",
+        "role": "USP2",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-ewdk03-144",
+        "name": "Kumar Kartikeyan",
+        "role": "USP2",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-2t3yof-145",
+        "name": "Vignesh Puthur",
+        "role": "USP2",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-677047-146",
+        "name": "Prashant Solanki",
+        "role": "USP2",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-xpw7jo-147",
+        "name": "Zeeshan Ansari",
+        "role": "USP2",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-hxsjir-148",
+        "name": "Lhuan Pretorius ✈️",
+        "role": "WK2",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-ghn3pz-149",
+        "name": "Rishabh Pant",
+        "role": "WK2",
+        "basePrice": 1,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-4fjzud-150",
+        "name": "QDK ✈️",
+        "role": "WK2",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-ykokb8-151",
+        "name": "Matthew Breetzke ✈️",
+        "role": "WK2",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-vyzs8w-152",
+        "name": "Tim Seifert ✈️",
+        "role": "WK2",
+        "basePrice": 1,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-ob2jgl-153",
+        "name": "Rahmanullah Gurbaz ✈️",
+        "role": "WK2",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-ircsjl-154",
+        "name": "Jordan Cox ✈️",
+        "role": "WK2",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-7kuv9k-155",
+        "name": "Kumar Kushagra",
+        "role": "UWK2",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-osaswf-156",
+        "name": "Vishnu Vinod",
+        "role": "UWK2",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-0g513h-157",
+        "name": "Abhishek Porel",
+        "role": "UWK2",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-41pzjj-158",
+        "name": "Robin Minz",
+        "role": "UWK2",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-f8vlee-159",
+        "name": "Anuj Rawat",
+        "role": "UWK2",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-x6itzm-160",
+        "name": "Aaryan Juyal",
+        "role": "UWK2",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-pvsegz-161",
+        "name": "Luvnith Sisodia",
+        "role": "UWK2",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-rlle30-162",
+        "name": "Donovan Ferreira ✈️",
+        "role": "AR2",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-a43pv7-163",
+        "name": "Cooper Connolly ✈️",
+        "role": "AR2",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-7dsfut-164",
+        "name": "Romario Shepherd ✈️",
+        "role": "AR2",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-eqtxyb-165",
+        "name": "Sam Curran ✈️",
+        "role": "AR2",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-b4vnzq-166",
+        "name": "Cameron Green ✈️",
+        "role": "AR2",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-gh1jxk-167",
+        "name": "Washington Sundar",
+        "role": "AR2",
+        "basePrice": 2,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-n19z3i-168",
+        "name": "Suryansh Shedge",
+        "role": "AR2",
+        "basePrice": 1,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-w5mikm-169",
+        "name": "Aiden Markram ✈️",
+        "role": "AR2",
+        "basePrice": 1,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-odtlbi-170",
+        "name": "Ramandeep Singh",
+        "role": "BA3",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-g5tl40-171",
+        "name": "Smaran Ravichandran",
+        "role": "BA3",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-lyxyea-172",
+        "name": "Shimron Hetmyer ✈️",
+        "role": "BA3",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-hi40ke-173",
+        "name": "Sherfane Rutherford ✈️",
+        "role": "BA3",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-qsewzh-174",
+        "name": "Pathum Nissanka ✈️",
+        "role": "BA3",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-esxbxd-175",
+        "name": "Rovman Powell ✈️",
+        "role": "BA3",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-t792v4-176",
+        "name": "Aquib Nabi",
+        "role": "PA3(C+UC)",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-6wmcc1-177",
+        "name": "Yash Thakur",
+        "role": "PA3(C+UC)",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-1vwa8j-178",
+        "name": "Tushar Deshpande",
+        "role": "PA3(C+UC)",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-hwq49k-179",
+        "name": "Jacob Duffy ✈️",
+        "role": "PA3(C+UC)",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-xs5364-180",
+        "name": "Mayank Yadav",
+        "role": "PA3(C+UC)",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-ija4sl-181",
+        "name": "Ashok Sharma",
+        "role": "PA3(C+UC)",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-2xgamg-182",
+        "name": "Nandre Burger ✈️",
+        "role": "PA3(C+UC)",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-idtw16-183",
+        "name": "Josh Tongue ✈️",
+        "role": "PA3(C+UC)",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-hxscjr-184",
+        "name": "Ravi Singh",
+        "role": "Miscelleneous",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-f3w3xt-185",
+        "name": "Fazalhaq Farooqui ✈️",
+        "role": "Miscelleneous",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-ptyloe-186",
+        "name": "Swapnil Singh",
+        "role": "Miscelleneous",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-tf1mnb-187",
+        "name": "Arjun Tendulkar",
+        "role": "Miscelleneous",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-qwkjyh-188",
+        "name": "Xavier Bartlett ✈️",
+        "role": "Miscelleneous",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-qswv7c-189",
+        "name": "Nuwan Thushara ✈️",
+        "role": "Miscelleneous",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-vht1ag-190",
+        "name": "Jhathavedh Subramanyan",
+        "role": "Miscelleneous",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-7crn80-191",
+        "name": "Mayank Agarwal",
+        "role": "Miscelleneous",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-xt4y40-192",
+        "name": "Deepak Chahar",
+        "role": "Miscelleneous",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-zf7e94-193",
+        "name": "Gerald Coetzee ✈️",
+        "role": "Miscelleneous",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-oeumkj-194",
+        "name": "Ramakrishna Ghosh",
+        "role": "Miscelleneous",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-zrqfnd-195",
+        "name": "Prithvi Shaw",
+        "role": "Miscelleneous",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-tdgd0h-196",
+        "name": "Rachin Ravindra ✈️",
+        "role": "Miscelleneous",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-slo4h7-197",
+        "name": "Dasun Shanaka ✈️",
+        "role": "Miscelleneous",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-7hl8ax-198",
+        "name": "Mitchell Owen ✈️",
+        "role": "Miscelleneous",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-77re9d-199",
+        "name": "Glenn Philips ✈️",
+        "role": "Miscelleneous",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-r9fijh-200",
+        "name": "James Cole ✈️",
+        "role": "Miscelleneous",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-il4qdq-201",
+        "name": "Bevon Jacobs ✈️",
+        "role": "Miscelleneous",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-nr9zkg-202",
+        "name": "Jonny Bairstow ✈️",
+        "role": "Miscelleneous",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-98272g-203",
+        "name": "Aman Rao",
+        "role": "Miscelleneous",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-o1z0va-204",
+        "name": "Tejasvi Dahiya",
+        "role": "Miscelleneous",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-tmmm5x-205",
+        "name": "Yash Dhull",
+        "role": "Miscelleneous",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-ttldu6-206",
+        "name": "Krains Fultera",
+        "role": "Miscelleneous",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-pryvz7-207",
+        "name": "Omkar Tarmale",
+        "role": "Miscelleneous",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-tvwl83-208",
+        "name": "Mangesh Yadav",
+        "role": "Miscelleneous",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-qreflq-209",
+        "name": "Mahli Beardman ✈️",
+        "role": "Miscelleneous",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-prrc3s-210",
+        "name": "Sikandar Raza ✈️",
+        "role": "Miscelleneous",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-94b4yg-211",
+        "name": "Arshin Kulkarni",
+        "role": "Miscelleneous",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-k6a045-212",
+        "name": "Hrithik Shokeen",
+        "role": "Miscelleneous",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-d330b6-213",
+        "name": "Jack Edwards ✈️",
+        "role": "Miscelleneous",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-ei7noa-214",
+        "name": "Akshat Raghuvanshi",
+        "role": "Miscelleneous",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-bi9c7w-215",
+        "name": "Dian Forrester ✈️",
+        "role": "Miscelleneous",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-w67w5z-216",
+        "name": "Saurabh Dubey",
+        "role": "Miscelleneous",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-s1n3ie-217",
+        "name": "Ajay Mandel",
+        "role": "Miscelleneous",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-9d2ml2-218",
+        "name": "Satwik Deswal",
+        "role": "Miscelleneous",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-1h86ik-219",
+        "name": "Spencer Johnson ✈️",
+        "role": "Miscelleneous",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-n7ronh-220",
+        "name": "Manoj Bhandage",
+        "role": "Miscelleneous",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-gsdi02-221",
+        "name": "Sushant Mishra",
+        "role": "Miscelleneous",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-1twlb6-222",
+        "name": "Sarthak Ranjan",
+        "role": "Miscelleneous",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-2lzp2l-223",
+        "name": "Ruchit Ahir",
+        "role": "Miscelleneous",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-qosq5h-224",
+        "name": "Liam Livingstone ✈️",
+        "role": "Miscelleneous",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-w0dmiv-225",
+        "name": "Vihaan Malhotra",
+        "role": "Miscelleneous",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-g0plfj-226",
+        "name": "Musheer Khan",
+        "role": "Miscelleneous",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-lk7678-227",
+        "name": "Raj Bawa",
+        "role": "Miscelleneous",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-gl1u8z-228",
+        "name": "Akash Madhwal",
+        "role": "Miscelleneous",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-7q0953-229",
+        "name": "Blessing Muzarabani ✈️",
+        "role": "Miscelleneous",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-qu6n3i-230",
+        "name": "Sahil Parekh",
+        "role": "Miscelleneous",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-7pwxdu-231",
+        "name": "Gurnoor Brar",
+        "role": "Miscelleneous",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-hndzcu-232",
+        "name": "Vansh Bedi",
+        "role": "Miscelleneous",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-qmcug6-233",
+        "name": "Raghu Sharma",
+        "role": "Miscelleneous",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-i89x5b-234",
+        "name": "RS Ambrish",
+        "role": "Miscelleneous",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-48wpc5-235",
+        "name": "Andreas Gous ✈️",
+        "role": "Miscelleneous",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-m5hcwj-236",
+        "name": "Liam Dawson ✈️",
+        "role": "Miscelleneous",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-jlamcu-237",
+        "name": "Rahul Tewatia",
+        "role": "Miscelleneous",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-skprvk-238",
+        "name": "Karun Nair",
+        "role": "Miscelleneous",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-e8ug2i-239",
+        "name": "Atharv Taide",
+        "role": "Miscelleneous",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-9uz0nl-240",
+        "name": "Anmolpreet Singh",
+        "role": "Miscelleneous",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-imfsbv-241",
+        "name": "Atit Seth",
+        "role": "Miscelleneous",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-hdurz3-242",
+        "name": "Kamindu Mendis ✈️",
+        "role": "Miscelleneous",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-xn2xhg-243",
+        "name": "Ajay Mandal",
+        "role": "Miscelleneous",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-njclfp-244",
+        "name": "Aman Khan",
+        "role": "Miscelleneous",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-29juvi-245",
+        "name": "Shahrukh Khan",
+        "role": "Miscelleneous",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-aupux3-246",
+        "name": "Abhishek Pathak",
+        "role": "Miscelleneous",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784665-v0t3kk-247",
+        "name": "Kuldeep Sen",
+        "role": "Miscelleneous",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784666-olwkeg-248",
+        "name": "Matheesha Pathirana ✈️",
+        "role": "Miscelleneous",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784666-xvr2uj-249",
+        "name": "Kanishk Chouhan",
+        "role": "Miscelleneous",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784666-4hx8c7-250",
+        "name": "Ben Dwarshuis ✈️",
+        "role": "Miscelleneous",
+        "basePrice": 0.5,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784666-2grzrm-251",
+        "name": "Connor Esterhuizen ✈️",
+        "role": "Miscelleneous",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      },
+      {
+        "id": "1792965784666-1c4kcr-252",
+        "name": "Daniel Lategan ✈️",
+        "role": "Miscelleneous",
+        "basePrice": 0.3,
+        "status": "pending",
+        "soldTo": null,
+        "soldPrice": null
+      }
+    ],
+    "currentPlayerId": "1792965784665-1iac0l-5"
+  }
+}
